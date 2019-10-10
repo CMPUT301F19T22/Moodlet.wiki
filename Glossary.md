@@ -1,4 +1,4 @@
-# License
+##  License
 Copyright (c) 2019 CMPUT301F19T22
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
