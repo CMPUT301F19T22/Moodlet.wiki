@@ -30,6 +30,15 @@ Jian (Henry) Wee
 * Helped make the UML diagram by adding classes and relationships
 * Contributed to the definitions in the glossary
 
+Justin Tan
+* Contributed to design discussions and helped outline the classes of the app
+* Contributed and proposed ideas for the UI design
+* Contributed to definitions in the glossary
+* Contributed to screen definitions
+* Contributed to the Search Fragment in the UML diagram
+* Attended weekly meetings 
+
+
 ### October 17 - October 23
 
 ***
