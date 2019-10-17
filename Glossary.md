@@ -10,7 +10,7 @@
 
 **Mood Event** - Logs/records of an individual’s emotional state
 
-**Recent Event** - A mood event with the latest recorded date and time
+**Recent Event** - A user's most recently added mood event.
 
 **Reasoning**  - Justification of a user’s emotional state. Can be a photograph or a textual comment.
 
