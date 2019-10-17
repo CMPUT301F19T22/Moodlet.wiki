@@ -15,6 +15,13 @@ James Ha
 * Contributed to user interface discussions and proposed UI designs
 * Helped make the UML diagram by adding classes and relationships
 
+Darren Tran
+* Contributed to UI/UX design discussion
+* Helped outline the classes of the app
+* Walked through possible user stories and storyboarded scenarios
+* Worked on the UML diagram by adding classes and relationships
+* Added definitions to the glossary
+
 Jian (Henry) Wee
 * Contributed to setting up the GitHub repository (PR/Issue Templates, Project/Backlog, etc.)
 * Contributed to design discussions and helped outline the classes of the app
