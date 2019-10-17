@@ -14,7 +14,7 @@
 
 **Reasoning**  - Justification of a user’s emotional state. Can be a photograph or a textual comment.
 
-**Social Situation** - The number of people involved in the mood event
+**Social Situation** - The number of people involved in the mood event. Can be alone, with someone else, with several people or with a crowd.
 
 **User** - An individual who has logged in and is using the functionality of the application
 
