@@ -1,3 +1,13 @@
 ### October 10 - October 16
+***
+
+Tamara Bojovic
+* Contributed to design discussions and helped outline the classes of the app
+* Contributed to user interface discussions and proposed UI designs
+* Helped outline the storyboard and transitions in the UI
+* Helped make the UML diagram by adding classes and relationships
+* Added definitions to the glossary
 
 ### October 17 - October 23
+
+***
