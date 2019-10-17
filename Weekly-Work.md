@@ -8,6 +8,13 @@ Tamara Bojovic
 * Helped make the UML diagram by adding classes and relationships
 * Added definitions to the glossary
 
+James Ha
+* Created the UI Mockups using Adobe XD
+* Created the Storyboard mockup using Adobe Illustrator
+* Contributed to design discussions and helped outline the classes of the app
+* Contributed to user interface discussions and proposed UI designs
+* Helped make the UML diagram by adding classes and relationships
+
 ### October 17 - October 23
 
 ***
