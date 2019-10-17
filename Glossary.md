@@ -1,3 +1,5 @@
+**Discovery** - Screen in the app where the user can search for participants to follow.
+
 **Emoticons** - Pictorial representation of a specified emotional states. Each emotional state has an emoticon
 
 **Emotional State** - The state of an individual’s emotions. How that person is feeling.
@@ -8,9 +10,13 @@
 
 **Follow Request** - Asking for permission to follow another user in order to view their most recent mood event
 
+**Friend Activity** - A list showing the most recent mood events of the participants that the user has followed.
+
 **Location** - The location of the user's device when the mood event is created. It is obtained from the device's GPS functionality.
 
 **Mood Event** - A single record of an individual’s emotional state. Each event has the current date and time, a required emotional state, an optional reason, and an optional social situation.
+
+**Mood Event Details** - The current data and time, reason, and social situation of a mood event.
 
 **Mood History** - A history of a user's mood events. Sorted in reverse chronological order by date and time.
 
@@ -23,8 +29,6 @@
 **Social Situation** - The number of people involved in the mood event. Can be alone, with someone else, with several people or with a crowd.
 
 **User** - An individual who has logged in and is using the functionality of the application. Has a unique username.
-
-
 
 
 
