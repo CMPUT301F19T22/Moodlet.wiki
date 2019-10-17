@@ -1,22 +1,24 @@
-**User** - An individual who has logged in and is using the functionality of the application
+**Emoticons** - Pictorial representation of a specified emotional states. Each emotional state has an emoticon
+
+**Emotional State** - The state of an individual’s emotions. How that person is feeling.
+
+**Followee** - An Individual who has requested to follow another individual
+
+**Follower** - An individual who is subscribed to another individual’s most recent mood event
+
+**Follow Request** - Asking for permission to follow another user in order to view their most recent mood event
 
 **Mood Event** - Logs/records of an individual’s emotional state
 
 **Recent Event** - A mood event with the latest recorded date and time
 
-**Emotional State** - The state of an individual’s emotions. How that person is feeling.
-
-**Follower** - An individual who is subscribed to another individual’s most recent mood event
-
-**Followee** - An Individual who has requested to follow another individual
-
-**Follow Request** - Asking for permission to follow another user in order to view their most recent mood event 
+**Reasoning**  - Justification of a user’s emotional state. Can be a photograph or a textual comment.
 
 **Social Situation** - The number of people involved in the mood event
 
-**Reasoning**  - Justification of a user’s emotional state. Can be a photograph or a textual comment.
+**User** - An individual who has logged in and is using the functionality of the application
 
-**Emoticons** - Pictorial representation of a specified emotional states. Each emotional state has an emoticon
+
 
 ##  License
 Copyright (c) 2019 CMPUT301F19T22
