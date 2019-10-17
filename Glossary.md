@@ -2,13 +2,15 @@
 
 **Emotional State** - The state of an individual’s emotions. How that person is feeling.
 
-**Followee** - An Individual who has requested to follow another individual
+**Followee** - A user who is following the specified user's most recent mood event.
 
-**Follower** - An individual who is subscribed to another individual’s most recent mood event
+**Follower** - A user whose most recent mood event is being followed by the specified user.
 
 **Follow Request** - Asking for permission to follow another user in order to view their most recent mood event
 
-**Mood Event** - Logs/records of an individual’s emotional state
+**Mood Event** - A single record of an individual’s emotional state. Each event has the current date and time, a required emotional state, an optional reason, and an optional social situation.
+
+**Mood History** - A history of a user's mood events. Sorted in reverse chronological order by date and time.
 
 **Recent Event** - A user's most recently added mood event.
 
@@ -16,7 +18,9 @@
 
 **Social Situation** - The number of people involved in the mood event. Can be alone, with someone else, with several people or with a crowd.
 
-**User** - An individual who has logged in and is using the functionality of the application
+**User** - An individual who has logged in and is using the functionality of the application. Has a unique username.
+
+
 
 
 
