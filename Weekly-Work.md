@@ -47,3 +47,7 @@ Ny Thi Tran
 
 ### October 17 - October 23
 ***
+Tamara Bojovic
+* Created and setup the Android Studio project
+* Implemented navigation using BottomNavigationView, AppBarConfiguration, and NavController
+* Created the MainActivity and fragments defining the main navigation views (Home, Feed, Search, and Map) so other group members can start their work in their assigned areas.
