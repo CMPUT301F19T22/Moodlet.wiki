@@ -1,12 +1,10 @@
 **Discovery** - Screen in the app where the user can search for participants to follow.
 
-**Emoticons** - Pictorial representation of a specified emotional states. Each emotional state has an emoticon
+**Emoticons** - Pictorial representation of a specified emotional states. Each emotional state has an emoticon.
 
-**Emotional State** - The state of an individual’s emotions. How that person is feeling.
+**Emotional State** - The state of an individual’s emotions. How that person is feeling. Can be one of _
 
-**Followee** - A user who is following the specified user's most recent mood event.
-
-**Follower** - A user whose most recent mood event is being followed by the specified user.
+**Follower** - A participant who is following the most recent mood event of the user.
 
 **Follow Request** - Asking for permission to follow another user in order to view their most recent mood event
 
