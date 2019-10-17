@@ -14,9 +14,9 @@
 
 **Social Situation** - The number of people involved in the mood event
 
-**Reasoning**  - justification of a user’s emotional state 
+**Reasoning**  - Justification of a user’s emotional state. Can be a photograph or a textual comment.
 
-**Emoticons** - Varying expressions to represent specified emotional states.
+**Emoticons** - Pictorial representation of a specified emotional states. Each emotional state has an emoticon
 
 ##  License
 Copyright (c) 2019 CMPUT301F19T22
