@@ -43,6 +43,7 @@ Ny Thi Tran
 * Contributed to the design discussions and help outline classes of the app
 * Contributed to the glossary by adding definitions 
 * Contributed to the user interface and proposed designs
-* Contributed to screen definitions  ### October 17 - October 23
+* Contributed to screen definitions  
 
+### October 17 - October 23
 ***
