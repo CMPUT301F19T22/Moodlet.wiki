@@ -16,7 +16,7 @@ James Ha
 * Helped make the UML diagram by adding classes and relationships
 
 Jian (Henry) Wee
-* Contributed to setting up the GitHub repository (PR/Issue Templates, Issues for backlog items, etc.)
+* Contributed to setting up the GitHub repository (PR/Issue Templates, Project/Backlog, etc.)
 * Contributed to design discussions and helped outline the classes of the app
 * Contributed to user interface discussions and proposed UI designs
 * Helped outline the storyboard and transitions in the UI
