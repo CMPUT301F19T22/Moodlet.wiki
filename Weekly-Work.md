@@ -38,7 +38,11 @@ Justin Tan
 * Contributed to the Search Fragment in the UML diagram
 * Attended weekly meetings 
 
-
-### October 17 - October 23
+Ny Thi Tran
+* Contributed to UML diagram by adding classes, relationships, fragments etc
+* Contributed to the design discussions and help outline classes of the app
+* Contributed to the glossary by adding definitions 
+* Contributed to the user interface and proposed designs
+* Contributed to screen definitions  ### October 17 - October 23
 
 ***
