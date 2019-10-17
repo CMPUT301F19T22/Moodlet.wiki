@@ -8,9 +8,13 @@
 
 **Follow Request** - Asking for permission to follow another user in order to view their most recent mood event
 
+**Location** - The location of the user's device when the mood event is created. It is obtained from the device's GPS functionality.
+
 **Mood Event** - A single record of an individual’s emotional state. Each event has the current date and time, a required emotional state, an optional reason, and an optional social situation.
 
 **Mood History** - A history of a user's mood events. Sorted in reverse chronological order by date and time.
+
+**Map** - A map showing the locations of the user's mood events and their followers' mood events.
 
 **Recent Event** - A user's most recently added mood event.
 
