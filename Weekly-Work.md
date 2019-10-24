@@ -54,3 +54,5 @@ Tamara Bojovic
 Jian (Henry) Wee
 * Created the Firebase project for the application
 * Connected Firebase to the application
+
+### October 24 - October 30
