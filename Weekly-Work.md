@@ -50,3 +50,7 @@ Tamara Bojovic
 * Created and setup the Android Studio project
 * Implemented navigation using BottomNavigationView, AppBarConfiguration, and NavController
 * Created the MainActivity and fragments defining the main navigation views (Home, Feed, Search, and Map) so other group members can start their work in their assigned areas.
+
+Jian (Henry) Wee
+* Created the Firebase project for the application
+* Connected Firebase to the application
