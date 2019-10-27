@@ -55,4 +55,12 @@ Jian (Henry) Wee
 * Created the Firebase project for the application
 * Connected Firebase to the Android application
 
+Darren Tran
+* Created User Interface for Registration and Login
+* Started Working on user registration and also connecting registration to Firebase
+
 ### October 24 - October 30
+
+Darren Tran
+* Continued working on connecting user registration to Firebase
+* Started working on user login
