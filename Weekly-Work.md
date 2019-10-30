@@ -59,6 +59,9 @@ Darren Tran
 * Created User Interface for Registration and Login
 * Started Working on user registration and also connecting registration to Firebase
 
+Ny Thi Tran
+* Started planning and working on specifying social event for user as well as deleting a mood event
+
 ### October 24 - October 30
 
 Darren Tran
