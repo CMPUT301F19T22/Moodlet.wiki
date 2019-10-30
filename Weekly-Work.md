@@ -67,3 +67,7 @@ Ny Thi Tran
 Darren Tran
 * Continued working on connecting user registration to Firebase
 * Started working on user login
+
+Ny Thi Tran
+* Continuation of specifying social event for user and deleting a mood event
+* Started planning on how to accept incoming follow requests 
