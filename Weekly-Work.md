@@ -63,7 +63,7 @@ Ny Thi Tran
 * Started planning and working on specifying social event for user as well as deleting a mood event
 
 ### October 24 - October 30
-
+***
 Darren Tran
 * Continued working on connecting user registration to Firebase
 * Started working on user login
@@ -71,3 +71,6 @@ Darren Tran
 Ny Thi Tran
 * Continuation of specifying social event for user and deleting a mood event
 * Started planning on how to accept incoming follow requests 
+
+### October 31 - November 6
+***
