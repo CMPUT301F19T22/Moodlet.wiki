@@ -74,3 +74,8 @@ Ny Thi Tran
 
 ### October 31 - November 6
 ***
+Darren Tran
+* Finished registration
+* Finished login
+* Started working on adding tests and comments
+* Updating documentation
