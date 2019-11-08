@@ -72,6 +72,10 @@ Ny Thi Tran
 * Continuation of specifying social event for user and deleting a mood event
 * Started planning on how to accept incoming follow requests 
 
+Tamara Bojovic
+* Worked on planning the Firestore database structure
+* Worked on structuring the Firestore queries
+
 ### October 31 - November 6
 ***
 Darren Tran
