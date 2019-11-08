@@ -1,4 +1,4 @@
-(**Angry**)[https://www.dictionary.com/browse/angry] - Feeling or showing answer or strong resentment. Expressing, caused by, or characterized by anger
+[**Angry**](https://www.dictionary.com/browse/angry) - Feeling or showing answer or strong resentment. Expressing, caused by, or characterized by anger
 
 **Discovery** - Screen in the app where the user can search for participants to follow.
 
