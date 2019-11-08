@@ -109,3 +109,15 @@ Tamara Bojovic
 * Created the MoodEventService to abstract database operations from the rest of the code
 * Hooked up the mood history to Firebase
 * Javadocs and tests for code I wrote
+
+James Ha
+* **[US 01.01.01]/[US 02.03.01]/[US 02.03.01]**
+    * Created fragments for adding
+    * Created and updated functionality for adding
+    * **[US 02.01.01]/[US 02.02.01]**
+        * Added ability to upload photos to firebase
+* **[US 01.04.01] + [US 01.03.01]** 
+    * Created fragments for viewing and editing
+    * Created functionality for editing moods
+
+* Wrote Javadoc for code I wrote
