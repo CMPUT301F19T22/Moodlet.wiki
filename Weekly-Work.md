@@ -88,3 +88,9 @@ Jian (Henry) Wee
 * Worked on MapFragment (Google MapView)
 * Wrote Javadoc and tests for MapFragment
 * Wrote tests for model classes
+
+Ny Thi Tran
+* Worked on RecyclerView for MoodHistoryFragment
+* Wrote Javadoc for MoodHistoryFragment
+* Helped revise UML Diagram
+* working on deleting mood from RecyclerView
