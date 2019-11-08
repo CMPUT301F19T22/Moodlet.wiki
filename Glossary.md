@@ -1,4 +1,4 @@
-[**Angry**](https://www.dictionary.com/browse/angry) - Feeling or showing answer or strong resentment. Expressing, caused by, or characterized by anger
+**Angry** - Feeling or showing anger  or strong resentment. Expressing, caused by, or characterized by anger
 
 **Discovery** - Screen in the app where the user can search for participants to follow.
 
@@ -30,7 +30,16 @@
 
 **User** - An individual who has logged in and is using the functionality of the application. Has a unique username.
 
+## Sources
 
+### Mood Definitions
+- [Angry](https://www.dictionary.com/browse/angry)
+- [Confused](https://dictionary.cambridge.org/dictionary/english/confused)
+- [Excited](https://www.dictionary.com/browse/excited)
+- [Happy](https://www.dictionary.com/browse/happy)
+- [Jealous](https://dictionary.cambridge.org/dictionary/english/jealous)
+- [Sad](https://www.dictionary.com/browse/sad)
+- [Scared](https://dictionary.cambridge.org/dictionary/english/scared)
 
 ##  License
 Copyright (c) 2019 CMPUT301F19T22
