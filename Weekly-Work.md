@@ -94,3 +94,9 @@ Ny Thi Tran
 * Wrote Javadoc for MoodHistoryFragment
 * Helped revise UML Diagram
 * working on deleting mood from RecyclerView
+
+Justin Tan
+* Worked on implementing the RecyclerView for User's Mood Event History
+* Helped with delete mood 
+* Wrote Javadoc for MoodEventAdapter
+* Helped revise UML 
