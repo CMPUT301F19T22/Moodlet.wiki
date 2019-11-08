@@ -1,16 +1,24 @@
 **Angry** - Feeling or showing anger  or strong resentment. Expressing, caused by, or characterized by anger
 
+**Confused** - The inability to think clearly or to understand something
+
 **Discovery** - Screen in the app where the user can search for participants to follow.
 
 **Emoticons** - Pictorial representation of a specified emotional states. Each emotional state has an emoticon.
 
-**Emotional State** - The state of an individual’s emotions. How that person is feeling. Can be one of _
+**Emotional State** - The state of an individual’s emotions. How that person is feeling. Can be one of *Angry*, *Confused*, *Excited*, *Happy*, *Jealous*, *Sad*, or *Scared*.
+
+**Excited** - Stirred emotionally; agitated; stimulated to activity
 
 **Follower** - A participant who is following the most recent mood event of the user.
 
 **Follow Request** - Asking for permission to follow another user in order to view their most recent mood event
 
 **Friend Activity** - A list showing the most recent mood events of the participants that the user has followed.
+
+**Happy** - Delighted, pleased, or glad, as over a particular thing. Characterized by or indicative of pleasure, contentment, or joy. 
+
+**Jealous** - The state of being unhappy or angry because someone has something that you want.
 
 **Location** - The location of the user's device when the mood event is created. It is obtained from the device's GPS functionality.
 
@@ -26,13 +34,17 @@
 
 **Reasoning**  - Justification of a user’s emotional state. Can be a photograph or a textual comment.
 
+**Sad** - Affected by unhappiness or grief, sorrowful, mournful.
+
+**Scared** - The state of being frightened or worried.
+
 **Social Situation** - The number of people involved in the mood event. Can be alone, with someone else, with several people or with a crowd.
 
 **User** - An individual who has logged in and is using the functionality of the application. Has a unique username.
 
 ## Sources
 
-### Mood Definitions
+### Emotion Definitions
 - [Angry](https://www.dictionary.com/browse/angry)
 - [Confused](https://dictionary.cambridge.org/dictionary/english/confused)
 - [Excited](https://www.dictionary.com/browse/excited)
