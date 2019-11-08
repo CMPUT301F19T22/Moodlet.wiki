@@ -1,2 +1,2 @@
-[High Resolution Image](https://i.imgur.com/PMlyGVm.png)
-![](https://i.imgur.com/PMlyGVm.png)
+[High Resolution Image](https://i.imgur.com/NL4lFvF.png)
+![](https://i.imgur.com/NL4lFvF.png)
