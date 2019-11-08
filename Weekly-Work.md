@@ -81,8 +81,8 @@ Tamara Bojovic
 Darren Tran
 * Finished registration
 * Finished login
-* Started working on adding tests and comments
-* Updating documentation
+* Wrote tests and added comments
+* Updated documentation and UML
 
 Jian (Henry) Wee
 * Worked on MapFragment (Google MapView)
