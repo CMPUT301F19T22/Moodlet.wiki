@@ -101,3 +101,11 @@ Justin Tan
 * Helped with delete mood 
 * Wrote Javadoc for MoodEventAdapter
 * Helped revise UML 
+
+Tamara Bojovic
+* Defined the Firestore database
+* Created the model classes (Event, MoodEvent, User etc.)
+* Created the feed/friend activity where the most recent events of the users the current user follows are shown
+* Created the MoodEventService to abstract database operations from the rest of the code
+* Hooked up the mood history to Firebase
+* Javadocs and tests for code I wrote
