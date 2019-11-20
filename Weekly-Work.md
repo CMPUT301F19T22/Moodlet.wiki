@@ -128,8 +128,12 @@ Darren Tran
 * Started adding loader icon for user registration and login
 
 Tamara Bojovic
-* Implemented the earch functionality (SearchFragment.java). Allows users to search for other users to follow
+* Implemented the search functionality (SearchFragment.java). Allows users to search for other users to follow
 * Added the appropriate methods to UserService and IUserServiceProvider to search for users based on a string prefix.
 * Implemented follow request sending. User presses request in Search list and a request is stored in Firestore.
 * Worked on the UI for the Feed/Friend activity, to make it match the mockups, changed the app-wide font to match the mockups
+
+Ny Thi Tran
+* Finished "Delete" function of mood event 
+* Started working on accepting follow request 
 
