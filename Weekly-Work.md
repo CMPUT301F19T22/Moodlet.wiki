@@ -121,3 +121,9 @@ James Ha
     * Created functionality for editing moods
 
 * Wrote Javadoc for code I wrote
+
+### November 7 - November 20
+
+Darren Tran
+* Started adding loader icon for user registration and login
+***
