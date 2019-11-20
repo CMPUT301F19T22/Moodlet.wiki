@@ -135,5 +135,9 @@ Tamara Bojovic
 
 Ny Thi Tran
 * Finished "Delete" function of mood event 
-* Started working on accepting follow request 
+* Started working on accepting follow request
+
+Justin Tan
+* Assisted with the Delete function 
+* Started implementing the specified emotional state filter for user's mood event
 
