@@ -141,3 +141,6 @@ Justin Tan
 * Assisted with the Delete function 
 * Started implementing the specified emotional state filter for user's mood event
 
+Jian (Henry) Wee
+* Started implementing add location functionality for mood event
+* Started on displaying mood events on map
