@@ -120,7 +120,7 @@ James Ha
     * Created fragments for viewing and editing
     * Created functionality for editing moods
 
-* Wrote Javadoc for code I wrote
+* Wrote Javadocs for code I wrote
 
 ### November 7 - November 20
 ***
@@ -141,6 +141,11 @@ Justin Tan
 * Assisted with the Delete function 
 * Started implementing the specified emotional state filter for user's mood event
 
-Jian (Henry) Wee
-* Started implementing add location functionality for mood event
-* Started on displaying mood events on map
+James Ha
+* Assisted with the Delete function
+* **Issue #95**
+    * Added load image functionality
+    * Changed MoodServices to return the Url of the images instead of the filepath
+    * Added char + word limit on Reason
+    * Minor comments/cleaning
+
