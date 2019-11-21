@@ -149,3 +149,6 @@ James Ha
     * Added char + word limit on Reason
     * Minor comments/cleaning
 
+Jian (Henry) Wee
+* Started implementing add location functionality for adding mood events
+* Started implementing functionality to display mood events on map
