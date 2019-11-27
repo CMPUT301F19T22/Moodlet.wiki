@@ -155,3 +155,7 @@ Jian (Henry) Wee
 
 ### November 21 - November 29
 ***
+Darren Tran
+* Finished loading animation for user registration and user login
+* Added custom toolbar on top of main activity with custom icons
+* Added logout functionality 
