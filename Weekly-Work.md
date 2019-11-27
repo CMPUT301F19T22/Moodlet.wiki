@@ -157,5 +157,8 @@ Jian (Henry) Wee
 ***
 Darren Tran
 * Finished loading animation for user registration and user login
-* Added custom toolbar on top of main activity with custom icons
+* Added custom toolbar on top of main activity with icons for:
+    * logout
+    * filtering
+    * redirection to follow requests page
 * Added logout functionality 
