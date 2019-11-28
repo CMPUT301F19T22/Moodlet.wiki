@@ -167,3 +167,9 @@ Jian (Henry) Wee
 * Implemented add location to mood event functionality
 * Implemented functionality to display mood events on the map
 * Added time difference to mood event
+
+James Ha
+* Modified custom toolbar on editing/viewing/adding moods
+* Made and implemented Mood Emoticons in .svg
+* Updated app icon
+* Refactoring code / cleaning
