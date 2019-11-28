@@ -161,4 +161,9 @@ Darren Tran
     * logout
     * filtering
     * redirection to follow requests page
-* Added logout functionality 
+* Added logout functionality
+
+Jian (Henry) Wee
+* Implemented add location to mood event functionality
+* Implemented functionality to display mood events on the map
+* Added time difference to mood event
