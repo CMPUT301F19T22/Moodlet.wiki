@@ -3,3 +3,4 @@
 
 # Design Pattern notes
 ### Adapter pattern
+The adapter pattern is used in all the ArrayAdapters of the List Views (eg. UserListAdapter, MoodEventAdapter). The intent is to convert the interface of a class into another interface that clients except. In the ArrayAdapters, the objects corresponding to the Adapter type (eg. User, MoodEvent) are converted to a ViewHolder that displays the object's info. The ViewHolder is used by the ListView or Recycler view. 
