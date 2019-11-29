@@ -1,2 +1,2 @@
-[High Resolution Image](https://puu.sh/EJzzZ/dc15a4a6ef.png)
-![](https://puu.sh/EJzzZ/dc15a4a6ef.png)
+[High Resolution Image](https://puu.sh/EJTvV/a22ea1f5a4.png)
+![](https://puu.sh/EJTvV/a22ea1f5a4.png)
