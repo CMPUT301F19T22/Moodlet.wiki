@@ -178,4 +178,11 @@ Ny Thi Tran
 * made activity & listview for Requests
 * implementation of accepting or declining follow requests
 * Updated UML diagram
-* wrote Delete test
+* wrote Delete intent test
+
+Tamara Bojovic
+* Hooked up Firestore to the RequestListActivity, in order to get requests
+* Implemented UserService methods that accept or decline a follow request and update Firestore
+* Added Javadocs for code I wrote
+* Updated the Model unit tests
+* Made the topbar match the UI mockups
