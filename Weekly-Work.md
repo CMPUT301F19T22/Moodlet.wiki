@@ -186,3 +186,8 @@ Tamara Bojovic
 * Added Javadocs for code I wrote
 * Updated the Model unit tests
 * Made the topbar match the UI mockups
+
+Justin Tan
+* Implemented emotional state filtering functionality for user's mood history
+* Added tests for filtering, follower requests, and searching
+* Added Javadocs for code I wrote
