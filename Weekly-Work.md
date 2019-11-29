@@ -173,3 +173,9 @@ James Ha
 * Made and implemented Mood Emoticons in .svg
 * Updated app icon
 * Refactoring code / cleaning
+
+Ny Thi Tran 
+* made activity & listview for Requests
+* implementation of accepting or declining follow requests
+* Updated UML diagram
+* wrote Delete test
