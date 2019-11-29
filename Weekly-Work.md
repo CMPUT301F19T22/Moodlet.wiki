@@ -167,6 +167,7 @@ Jian (Henry) Wee
 * Implemented add location to mood event functionality
 * Implemented functionality to display mood events on the map
 * Added time difference to mood event
+* Added tests for map fragment markers
 
 James Ha
 * Modified custom toolbar on editing/viewing/adding moods
