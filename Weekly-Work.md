@@ -175,10 +175,10 @@ James Ha
 * Refactoring code / cleaning
 
 Ny Thi Tran 
-* made activity & listview for Requests
-* implementation of accepting or declining follow requests
+* Made activity & listview for Requests
+* Implementation of accepting or declining follow requests
 * Updated UML diagram
-* wrote Delete intent test
+* Wrote Delete unit test
 
 Tamara Bojovic
 * Hooked up Firestore to the RequestListActivity, in order to get requests
