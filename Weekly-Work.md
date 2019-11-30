@@ -162,6 +162,8 @@ Darren Tran
     * filtering
     * redirection to follow requests page
 * Added logout functionality
+* Updated UML diagram to reflect the changes in our code
+* Added javadocs for the code I wrote
 
 Jian (Henry) Wee
 * Implemented add location to mood event functionality
