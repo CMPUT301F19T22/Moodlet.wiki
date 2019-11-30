@@ -7,3 +7,6 @@ The adapter pattern is used in all the ArrayAdapters of the ListViews/RecyclerVi
 
 ### Bridge Pattern
 The bridge pattern is used in the MoodEventService and UserService and their corresponding interfaces IMoodEventServiceProvider and IUserServiceProvider. The abstraction is decoupled from its implementation. The component is decomposed into interface and implementation. The interface objects (IMoodEventServiceProvider and IUserServiceProvider) are the "handles" used by the clients, and the implementation (MoodEventService and UserService) is safely encapsulated so that it may continue to evolve or to even be entirely replaced. 
+
+### Observer Pattern
+The observer pattern is used in the MoodEventService and UserService. These classes provide interfaces to other objects that can implement in order to subscribe to updates. These are used in the mood history, feed, and map fragments to automatically update their states.
